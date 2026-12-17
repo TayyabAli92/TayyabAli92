@@ -11,7 +11,7 @@
 
 - 🔭 I’m currently working on building **responsive & scalable web applications**  
 - 🌱 I’m currently learning **Backend Development** & **API Integration**
-- 👨‍💻 All of my projects are available at: [My Portfolio](https://my-portfolio-psi-nine-29.vercel.app/)  
+- 👨‍💻 All of my projects are available at: [My Portfolio](https://tayyab-ali-nu.vercel.app/)  
 - 💬 Ask me about: **Web Developer**, **Python**, **Next.js**, **Tailwind CSS**
 - 📫 How to reach me: **tayyabali.personal@gmail.com**
 - ⚡ Fun Fact: I love solving real-world problems & creating beautiful UIs
